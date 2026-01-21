@@ -1,5 +1,7 @@
 - name: Un essai pour saluer le monde
   hosts: all
+  vars: 
+    qui: moi
   tasks:
     - name: Salut le monde message
       debug:

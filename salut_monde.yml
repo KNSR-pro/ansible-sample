@@ -5,4 +5,4 @@
   tasks:
     - name: Salut le monde message
       debug:
-        msg: "Salut Monde !"
+        msg: "Salut Monde ! C'est {{ qui }} :)"

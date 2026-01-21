@@ -1,6 +1,0 @@
-- name: Un essai pour saluer le monde
-  hosts: all
-  tasks:
-    - name: Salut le monde message
-      debug:
-        msg: "Salut Monde !"
